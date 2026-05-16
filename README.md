@@ -1,18 +1,23 @@
 <div align="center">
 
 <pre>
-          ____        _
-         / __ \____  (_)___  ____
-        / / / / __ \/ / __ \/ __ \
-       / /_/ / / / / / /_/ / / / /
-       \____/_/ /_/_/\____/_/ /_/
 
-          _____                                 
-         / ___/______________ _____  ___  _____
-         \__ \/ ___/ ___/ __ `/ __ \/ _ \/ ___/
-        ___/ / /__/ /  / /_/ / /_/ /  __/ /    
-       /____/\___/_/   \__,_/ .___/\___/_/     
-                           /_/                 
+ ██████╗ ███╗   ██╗██╗ ██████╗ ███╗   ██╗
+██╔═══██╗████╗  ██║██║██╔═══██╗████╗  ██║
+██║   ██║██╔██╗ ██║██║██║   ██║██╔██╗ ██║
+██║   ██║██║╚██╗██║██║██║   ██║██║╚██╗██║
+╚██████╔╝██║ ╚████║██║╚██████╔╝██║ ╚████║
+ ╚═════╝ ╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝  ╚═══╝
+
+███████╗ ██████╗██████╗  █████╗ ██████╗ ███████╗██████╗
+██╔════╝██╔════╝██╔══██╗██╔══██╗██╔══██╗██╔════╝██╔══██╗
+███████╗██║     ██████╔╝███████║██████╔╝█████╗  ██████╔╝
+╚════██║██║     ██╔══██╗██╔══██║██╔═══╝ ██╔══╝  ██╔══██╗
+███████║╚██████╗██║  ██║██║  ██║██║     ███████╗██║  ██║
+╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚══════╝╚═╝  ╚═╝
+
+        Cybersecurity • Automation • AI • Research
+
 </pre>
 
 # 🧅 Onion Scraper
@@ -148,14 +153,6 @@ Please ensure your code follows standard Python PEP-8 guidelines and doesn't bre
 This project is open-source and available under the **MIT License**. Feel free to use, modify, and distribute as you see fit. 
 
 ---
-
-## 📫 Contact
-
-If you have any questions, suggestions, or feature requests, feel free to reach out or open an issue on the repository!
-
-- **GitHub Issues:** [Open an Issue](https://github.com/smartboy223/onion_scraper/issues)
-- **Email:** your.email@example.com *(Replace with your actual contact info)*
-
 <br>
 <div align="center">
   <sub>Built with 💻 and 🧅 by the open-source community.</sub>
