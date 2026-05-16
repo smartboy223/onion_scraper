@@ -1,9 +1,18 @@
 <div align="center">
 
 <pre>
-  █▀▀█ █▀▀▄ ░▀░ █▀▀█ █▀▀▄
-  █░░█ █░░█ ▀█▀ █░░█ █░░█
-  ▀▀▀▀ ▀  ▀ ▀▀▀ ▀▀▀▀ ▀  ▀
+          ____        _
+         / __ \____  (_)___  ____
+        / / / / __ \/ / __ \/ __ \
+       / /_/ / / / / / /_/ / / / /
+       \____/_/ /_/_/\____/_/ /_/
+
+          _____                                 
+         / ___/______________ _____  ___  _____
+         \__ \/ ___/ ___/ __ `/ __ \/ _ \/ ___/
+        ___/ / /__/ /  / /_/ / /_/ /  __/ /    
+       /____/\___/_/   \__,_/ .___/\___/_/     
+                           /_/                 
 </pre>
 
 # 🧅 Onion Scraper
@@ -44,12 +53,12 @@ Whether you prefer a seamless graphical interface or a sleek CLI (powered by `ri
 
 <div align="center">
 
-<img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=A%20clean%20dark%20mode%20desktop%20application%20UI%2C%20cybersecurity%20tool%20for%20downloading%20files%2C%20featuring%20progress%20bars%2C%20a%20terminal%20log%20window%2C%20and%20a%20green%20status%20indicator%2C%20professional%20software%20interface%2C%20high%20resolution&image_size=landscape_16_9" alt="Main GUI Window" width="800"/>
+<img src="assets/screenshots/main-ui.svg" alt="Main GUI Window" width="900"/>
 <br>
 <i>Main dashboard featuring Tor auto-detection, URL history, and download progress tracking.</i>
 <br><br>
 
-<img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=A%20clean%20dark%20mode%20desktop%20application%20UI%2C%20file%20explorer%20tree%20view%20with%20checkboxes%2C%20cybersecurity%20tool%20interface%2C%20professional%20software%20design%2C%20high%20resolution&image_size=landscape_16_9" alt="Scan First Mode" width="800"/>
+<img src="assets/screenshots/scan-tree.svg" alt="Scan First Mode" width="900"/>
 <br>
 <i>"Scan First" playbook mode allowing you to select specific files and folders before downloading.</i>
 
@@ -144,7 +153,7 @@ This project is open-source and available under the **MIT License**. Feel free t
 
 If you have any questions, suggestions, or feature requests, feel free to reach out or open an issue on the repository!
 
-- **GitHub Issues:** [Open an Issue](https://github.com/yourusername/onion-scraper/issues)
+- **GitHub Issues:** [Open an Issue](https://github.com/smartboy223/onion_scraper/issues)
 - **Email:** your.email@example.com *(Replace with your actual contact info)*
 
 <br>
